@@ -1,5 +1,77 @@
 const MATSUNOYA_MENU_LIST = [
   [
+    "いくらのせサーモンレアかつ定食",
+    1590,
+    {
+      "カロリー": "993kcal",
+      "たんぱく質": "33.3g",
+      "脂質": "46.6g",
+      "炭水化物": "115.5g",
+      "食塩相当量": "6g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/teishoku/tei_ikura_salmonrare_hp_261202.html"
+  ],
+  [
+    "サーモンレアかつ＆ロースかつ定食",
+    1190,
+    {
+      "カロリー": "1028kcal",
+      "たんぱく質": "37.8g",
+      "脂質": "44.3g",
+      "炭水化物": "124.6g",
+      "食塩相当量": "4.9g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/moriawase/mori_salmonrare_rosu_hp_261202.html"
+  ],
+  [
+    "サーモンレアかつ＆“国産ゆめの大地”ロースかつ定食",
+    1490,
+    {
+      "カロリー": "1182kcal",
+      "たんぱく質": "44.6g",
+      "脂質": "55.8g",
+      "炭水化物": "130.6g",
+      "食塩相当量": "6.4g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/moriawase/mori_salmonrare_yumenodaichi_rosu_hp_261202.html"
+  ],
+  [
+    "サーモンレアかつ＆“国産ゆめの大地”超厚切りリブロースかつ定食",
+    1790,
+    {
+      "カロリー": "1403kcal",
+      "たんぱく質": "55.2g",
+      "脂質": "72.8g",
+      "炭水化物": "137.6g",
+      "食塩相当量": "6.7g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/moriawase/mori_salmonrare_yumenodaichi_ribu_hp_261202.html"
+  ],
+  [
+    "豪華海鮮盛合せ（カキ２個・アジ１枚・サーモンレアかつ1枚・海老１尾）定食",
+    1390,
+    {
+      "カロリー": "1240kcal",
+      "たんぱく質": "38.8g",
+      "脂質": "62.4g",
+      "炭水化物": "136.2g",
+      "食塩相当量": "6.4g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/moriawase/mori_gouka_kaisen_salmonrare_ebi_hp_261202.html"
+  ],
+  [
+    "海鮮盛合せ（カキ２個・アジ１枚・サーモンレアかつ1枚）定食",
+    1290,
+    {
+      "カロリー": "1064kcal",
+      "たんぱく質": "33.4g",
+      "脂質": "48.5g",
+      "炭水化物": "128.9g",
+      "食塩相当量": "6g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/moriawase/mori_kaisen_salmonrare_hp_261202.html"
+  ],
+  [
     "“国産ゆめの大地”ロースかつ定食",
     990,
     {
@@ -384,6 +456,18 @@ const MATSUNOYA_MENU_LIST = [
     "https://www.matsuyafoods.co.jp/matsunoya/menu/donburi/don_kaki_hp_260916.html"
   ],
   [
+    "いくらのせサーモンレアかつ定食",
+    1590,
+    {
+      "カロリー": "993kcal",
+      "たんぱく質": "33.3g",
+      "脂質": "46.6g",
+      "炭水化物": "115.5g",
+      "食塩相当量": "6g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/teishoku/tei_ikura_salmonrare_hp_261202.html"
+  ],
+  [
     "“国産ゆめの大地”ロースかつ定食",
     990,
     {
@@ -658,6 +742,66 @@ const MATSUNOYA_MENU_LIST = [
       "食塩相当量": "7g"
     },
     "https://www.matsuyafoods.co.jp/matsunoya/menu/teishoku/tei_oroshipon_karaage8_hp_260708.html"
+  ],
+  [
+    "サーモンレアかつ＆ロースかつ定食",
+    1190,
+    {
+      "カロリー": "1028kcal",
+      "たんぱく質": "37.8g",
+      "脂質": "44.3g",
+      "炭水化物": "124.6g",
+      "食塩相当量": "4.9g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/moriawase/mori_salmonrare_rosu_hp_261202.html"
+  ],
+  [
+    "サーモンレアかつ＆“国産ゆめの大地”ロースかつ定食",
+    1490,
+    {
+      "カロリー": "1182kcal",
+      "たんぱく質": "44.6g",
+      "脂質": "55.8g",
+      "炭水化物": "130.6g",
+      "食塩相当量": "6.4g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/moriawase/mori_salmonrare_yumenodaichi_rosu_hp_261202.html"
+  ],
+  [
+    "サーモンレアかつ＆“国産ゆめの大地”超厚切りリブロースかつ定食",
+    1790,
+    {
+      "カロリー": "1403kcal",
+      "たんぱく質": "55.2g",
+      "脂質": "72.8g",
+      "炭水化物": "137.6g",
+      "食塩相当量": "6.7g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/moriawase/mori_salmonrare_yumenodaichi_ribu_hp_261202.html"
+  ],
+  [
+    "豪華海鮮盛合せ（カキ２個・アジ１枚・サーモンレアかつ1枚・海老１尾）定食",
+    1390,
+    {
+      "カロリー": "1240kcal",
+      "たんぱく質": "38.8g",
+      "脂質": "62.4g",
+      "炭水化物": "136.2g",
+      "食塩相当量": "6.4g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/moriawase/mori_gouka_kaisen_salmonrare_ebi_hp_261202.html"
+  ],
+  [
+    "海鮮盛合せ（カキ２個・アジ１枚・サーモンレアかつ1枚）定食",
+    1290,
+    {
+      "カロリー": "1064kcal",
+      "たんぱく質": "33.4g",
+      "脂質": "48.5g",
+      "炭水化物": "128.9g",
+      "食塩相当量": "6g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/moriawase/mori_kaisen_salmonrare_hp_261202.html"
   ],
   [
     "“国産ゆめの大地”ロースかつ＆海老フライ（1尾）定食",
@@ -994,6 +1138,18 @@ const MATSUNOYA_MENU_LIST = [
       "食塩相当量": "0～0.1g"
     },
     "https://www.matsuyafoods.co.jp/matsunoya/menu/okosama/okosama_mammy_hp_230222.html"
+  ],
+  [
+    "単品サーモンレアかつ",
+    590,
+    {
+      "カロリー": "198kcal",
+      "たんぱく質": "11.1g",
+      "脂質": "12.5g",
+      "炭水化物": "11.2g",
+      "食塩相当量": "2.4g"
+    },
+    "https://www.matsuyafoods.co.jp/matsunoya/menu/souzai/souzai_salmonrare_hp_261202.html"
   ],
   [
     "単品“国産ゆめの大地”ロースかつ",
